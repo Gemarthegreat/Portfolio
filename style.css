@@ -35,28 +35,6 @@
     --header-h: 64px;
 }
 
-:root[data-theme="dark"] {
-    --bg: #161615;
-    --surface: #1d1d1b;
-    --surface-alt: #242422;
-    --text: #ecebe8;
-    --text-muted: #9b9a95;
-    --border: #2e2e2b;
-    --btn-bg: #ecebe8;
-    --btn-bg-hover: #cfcdc8;
-    --btn-text: #111111;
-    --header-bg: rgba(22, 22, 21, 0.85);
-
-    --red-bg: #3a2322;
-    --red-fg: #f0a9a7;
-    --blue-bg: #1c2e3a;
-    --blue-fg: #8cc7ec;
-    --green-bg: #222e22;
-    --green-fg: #9fcea2;
-    --yellow-bg: #373020;
-    --yellow-fg: #e6c06b;
-}
-
 /* ---------- 2. Reset & base ---------- */
 *,
 *::before,
@@ -227,12 +205,6 @@ h3 {
         radial-gradient(500px circle at 5% 55%, rgba(31, 108, 159, 0.03), transparent 60%);
 }
 
-:root[data-theme="dark"] .ambient {
-    background:
-        radial-gradient(600px circle at 85% 8%, rgba(230, 192, 107, 0.04), transparent 60%),
-        radial-gradient(500px circle at 5% 55%, rgba(140, 199, 236, 0.03), transparent 60%);
-}
-
 /* ---------- 5. Header & navigation (mobile first) ---------- */
 .site-header {
     position: sticky;
@@ -302,18 +274,6 @@ h3 {
 
 .icon-btn:active {
     transform: scale(0.96);
-}
-
-.icon-sun {
-    display: none;
-}
-
-:root[data-theme="dark"] .icon-sun {
-    display: block;
-}
-
-:root[data-theme="dark"] .icon-moon {
-    display: none;
 }
 
 /* Hamburger icon built from two bars */
@@ -622,8 +582,9 @@ h3 {
 
 .project-img {
     width: 100%;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
+    object-position: top center;
     border-bottom: 1px solid var(--border);
     background: var(--surface-alt);
 }
@@ -921,7 +882,7 @@ kbd {
     }
 
     .projects-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
         gap: 24px;
     }
 
