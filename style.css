@@ -234,16 +234,13 @@ h3 {
 }
 
 .logo-mark {
-    display: grid;
-    place-items: center;
-    width: 32px;
-    height: 32px;
+    display: block;
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
     border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
-    background: var(--surface);
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 0.02em;
+    border-radius: 50%;
+    background: var(--surface-alt);
 }
 
 .logo-text {
@@ -869,7 +866,7 @@ kbd {
 
     .hero-grid {
         grid-template-columns: 1.4fr 1fr;
-        align-items: center;
+        align-items: start;
         gap: 72px;
     }
 
